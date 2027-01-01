@@ -1,0 +1,76 @@
+! ==============================================================================
+! AdGuard Home Custom Filtering Rules — Amazon Fire TV Stick HD (Vega OS 2.1)
+! ==============================================================================
+! Uso recomendado:
+!   1. En AdGuard Home -> Filtros -> Reglas de filtrado personalizadas,
+!      pega este bloque (o inclúyelo junto a HaGeZi Multi PRO / Smart-TV List).
+!   2. Crea un perfil de cliente en AdGuard Home para la IP/MAC de tu Fire TV
+!      si quieres aplicar reglas específicas solo a este dispositivo.
+!   3. Si activas el Tier 2 (bloqueo OTA), recuerda que detendrá actualizaciones
+!      de Vega OS 2.1 hasta que lo comentes de nuevo.
+! ==============================================================================
+
+! ------------------------------------------------------------------------------
+! TIER 1: Telemetría, Métricas, Diagnóstico y Publicidad de Interfaz (SEGURO)
+! ------------------------------------------------------------------------------
+||device-metrics-us.amazon.com^
+||device-metrics-us-2.amazon.com^
+||mads.amazon.com^
+||mads.amazon-adsystem.com^
+||aax-us-east.amazon-adsystem.com^
+||aax-eu.amazon-adsystem.com^
+||c.amazon-adsystem.com^
+||s.amazon-adsystem.com^
+||fls-na.amazon.com^
+||fls-eu.amazon.com^
+||unagi-na.amazon.com^
+||unagi-eu.amazon.com^
+||global.telemetry.insights.video.a2z.com^
+||logs.amazon.com^
+||sstats.amazon.com^
+||ktpx.amazon.com^
+||ktpx-eu.amazon.com^
+||aviary.amazon.com^
+||arcus-uswest.amazon.com^
+||arcus-euwest.amazon.com^
+||ichnaea.netflix.com^
+||logs.netflix.com^
+||customerevents.netflix.com^
+||app-measurement.com^
+||firebaselogging-pa.googleapis.com^
+
+! ------------------------------------------------------------------------------
+! TIER 2: Congelación de Actualizaciones OTA de Amazon (ACTIVO — igual que Xiaomi)
+! Equivalente funcional a desactivar com.xiaomi.mitv.updateservice en Xiaomi.
+! Para volver a permitir actualizaciones de Vega OS 2.1, antepón '! ' a estas líneas.
+! ------------------------------------------------------------------------------
+||softwareupdates.amazon.com^
+||updates.amazon.com^
+||d1s31zyz7dcc2d.cloudfront.net^
+||amzdigitaldownloads.edgesuite.net^
+||amzdigital-a.akamaihd.net^
+||d1v5ir2lpwr8os.cloudfront.net^
+||d22qjgpmds2bjr.cloudfront.net^
+||d2gatte9o95jao.cloudfront.net^
+||d2lo25audvlgyh.cloudfront.net^
+||d2nd2hlya8il3c.cloudfront.net^
+||d319d1tzjddwzu.cloudfront.net^
+||d3p8zr0ffa9t17.cloudfront.net^
+||d3uxfe7dw0hhy7.cloudfront.net^
+
+! ------------------------------------------------------------------------------
+! TIER 3: Allowlist Obligatoria (Protege Streaming, Tienda, DRM y Login)
+! ------------------------------------------------------------------------------
+@@||atv-ps.amazon.com^
+@@||atv-ps-eu.amazon.com^
+@@||atv-ext.amazon.com^
+@@||atv-ext-eu.amazon.com^
+@@||api.amazon.com^
+@@||api.amazon.es^
+@@||mas-ext.amazon.com^
+@@||mas-ext-eu.amazon.com^
+@@||device-messaging-na.amazon.com^
+@@||device-messaging-eu.amazon.com^
+@@||ntp-g7g.amazon.com^
+@@||nrdp.nccp.netflix.com^
+@@||apitv-cdn.digionline.ro^

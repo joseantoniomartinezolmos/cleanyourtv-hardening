@@ -1,0 +1,53 @@
+# Xiaomi MiTV-AFKR0 (codename jaws, platform sc2), Android TV 11 (SDK 30).
+# Debloat list - CleanYourTV
+#
+# Regla de oro: Paquetes DESACTIVADOS (pm disable-user --user 0), nunca desinstalados.
+# Reversión: powershell -ExecutionPolicy Bypass -File xiaomi-tv\scripts\restore-xiaomi.ps1
+
+# --- Telemetría, Rastreo y Publicidad de Xiaomi ---
+com.miui.tv.analytics
+com.xiaomi.statistic
+com.xm.webcontent
+com.xiaomo.tv.milegal
+com.xiaomi.android.tvsetup.partnercustomizer
+android.autoinstalls.config.xioami.mibox3
+com.xiaomi.tvqs.overseas
+
+# --- Capas de Contenido y PatchWall de Xiaomi ---
+com.mitv.tvhome.atv
+com.mitv.tvhome.michannel
+com.mitv.tvhome.oemtab
+
+# --- Aplicaciones Multimedia Duplicadas de Xiaomi (Sustituidas/Innecesarias) ---
+com.xiaomi.mitv.mediaexplorer
+com.mitv.videoplayer
+com.mitv.gallery
+com.xiaomi.mimusic2
+com.xiaomi.mitv.smartshare
+com.xiaomi.wfdsinkhelperservice
+
+# --- Congelación de Actualizaciones del Sistema de Xiaomi ---
+com.xiaomi.mitv.updateservice
+
+# --- Setup Wizard / Recovery Launcher de Google TV ---
+com.google.android.tungsten.setupwraith
+
+# --- Launcher de Fabrica de Google TV (Home anterior) ---
+com.google.android.apps.tv.launcherx
+
+# --- Recomendaciones y Servicios Innecesarios de Google ---
+com.google.android.youtube.tvmusic
+com.google.android.videos
+com.google.android.katniss
+com.google.android.play.games
+com.google.android.feedback
+
+# --- Aplicaciones de Usuario No Utilizadas ---
+com.movistarplus.androidtv
+com.wbd.stream
+com.hbo.hbonow
+org.xbmc.kodi
+com.rtve.androidtv
+com.antena3.atresplayer.tv
+com.disney.disneyplus
+com.esaba.downloader
